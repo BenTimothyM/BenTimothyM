@@ -6,15 +6,15 @@ I am an undergraduate student at **Tanjungpura University**, dedicated to bridgi
 
 ---
 
-### 🌟 About Me
-- 🎓 **Education:** Currently pursuing my higher education at **Tanjungpura University**, building a strong foundation in advanced economics, financial markets, and quantitative analysis.
-- 💼 **Past Experience:** Successfully completed an internship at the **Bureau of Leadership Administration, West Kalimantan Provincial Secretariat**, where I managed government administration and corporate financial reporting workflows.
-- 🎯 **Current Focus:** Deep diving into *AI Prompt Engineering*, hands-on IT support troubleshooting, system optimization, and building tech projects through rapid vibe coding.
-- 🗺️ **Aspiration:** Developing the analytical and strategic expertise required to design resilient, tech-driven macroeconomic policies for the next generation.
+### About Me
+- **Education:** Currently pursuing my higher education at **Tanjungpura University**, building a strong foundation in advanced economics, financial markets, and quantitative analysis.
+- **Past Experience:** Successfully completed an internship at the **Bureau of Leadership Administration, West Kalimantan Provincial Secretariat**, where I managed government administration and corporate financial reporting workflows.
+- **Current Focus:** Deep diving into *AI Prompt Engineering*, hands-on IT support troubleshooting, system optimization, and building tech projects through rapid vibe coding.
+- **Aspiration:** Developing the analytical and strategic expertise required to design resilient, tech-driven macroeconomic policies for the next generation.
 
 ---
 
-### 🛠️ Skills & Tools
+### Skills & Tools
 
 | Domain | Skills & Tools |
 | :--- | :--- |
@@ -26,7 +26,7 @@ I am an undergraduate student at **Tanjungpura University**, dedicated to bridgi
 
 ---
 
-### 🌐 Connect with Me
+### Connect with Me
 
 - 🔗 **Portofolio:** [nneb.is-a.dev](https://nneb.is-a.dev)
 - 🐙 **GitHub:** [github.com/BenTimothyM](https://github.com/BenTimothyM)
