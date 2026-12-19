@@ -42,6 +42,7 @@ class Builder:
 me = Builder()
 print(f"Hi, I'm {me.name}!")
 ```
+</details>
 
 ### Skills & Tools
 
