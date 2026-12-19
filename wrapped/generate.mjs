@@ -494,7 +494,7 @@ function careerCard() {
   });
   if (edu.length) {
     b += anim(label(P + 24, eduLabelY, "Academic", { fill: C.ink }), "rise");
-    b += anim(text(P + 20, eduTitleY, "Top album, Education edition", { f: "black", size: fit("Top album, Education edition", "black", 52, W - 2 * P - 40), fill: C.ink }), "rise");
+    b += anim(text(P + 20, eduTitleY, "Top album, education edition", { f: "black", size: fit("Top album, education edition", "black", 52, W - 2 * P - 40), fill: C.ink }), "rise");
     edu.forEach((it, i) => {
       let c = `<line x1="0" y1="-${rowH - 44}" x2="${W - 2 * P - 48}" y2="-${rowH - 44}" stroke="${C.ink}" stroke-opacity="0.12" stroke-width="1.5"/>`;
       const accent = /now|present/i.test(it.period || "");
