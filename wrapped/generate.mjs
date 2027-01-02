@@ -310,8 +310,7 @@ function heroCard(d) {
     `<g clip-path="url(#hc)">${shapes}</g>` +
     anim(label(48, 92, `GitHub Wrapped · @${config.login}`, { fill: C.lime }), "rise") +
     anim(text(44, 92 + big * 0.98, name, { f: "black", size: big }), "rise") +
-    anim(text(44, 92 + big * 1.92, String(d.year), { f: "black", size: big, fill: C.lime }), "rise") +
-    anim(text(44, 92 + big * 2.86, "Wrapped", { f: "black", size: big }), "rise") +
+    anim(text(44, 92 + big * 2.86, "Wrapped", { f: "black", size: big, fill: C.lime }), "rise") +
     anim(text(48, H - 40, config.tagline, { f: "semi", size: fit(config.tagline, "semi", 22, 520), opacity: 0.75 }), "rise");
   return svg(W, H, `<defs><clipPath id="hc"><rect width="${W}" height="${H}" rx="32"/></clipPath></defs>${body}`, `${config.displayName}'s ${d.year} GitHub Wrapped`);
 }
